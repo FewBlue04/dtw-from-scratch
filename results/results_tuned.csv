@@ -1,0 +1,5 @@
+dataset,method,window,k,cv_accuracy,test_accuracy,test_macro_f1,test_wall_seconds
+UWaveGestureLibraryX,euclidean_tuned,0,1,0.7098,0.7393,0.7097,71.2
+UWaveGestureLibraryX,dtw_tuned,32,5,0.7477,0.7755,0.7441,164.5
+ItalyPowerDemand,euclidean_tuned,0,3,0.9846,0.9563,0.9563,0.1
+ItalyPowerDemand,dtw_tuned,0,3,0.9846,0.9563,0.9563,0.2
